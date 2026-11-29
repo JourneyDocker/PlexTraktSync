@@ -1,0 +1,4 @@
+schedules:
+  check-upstream.yml:
+    - cron: '0 */6 * * *'
+      timezone: 'America/Chicago'

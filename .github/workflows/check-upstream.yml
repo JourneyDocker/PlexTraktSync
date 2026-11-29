@@ -1,9 +1,6 @@
 name: Check Upstream Updates
 
 on:
-  schedule:
-    - cron: '0 */6 * * *'   # every 6 hours
-      timezone: 'America/Chicago'
   workflow_dispatch:
 
 permissions:
