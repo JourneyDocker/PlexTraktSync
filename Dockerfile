@@ -6,7 +6,7 @@
 # minimal runtime image.
 # ==============================================================================
 
-ARG PYTHON_IMAGE=python:3.15.2-alpine
+ARG PYTHON_IMAGE=python:3.15.3-alpine
 
 # --- Clone Source --------------------------------------------------------------
 FROM alpine/git:latest AS source
